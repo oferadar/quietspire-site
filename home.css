@@ -233,8 +233,7 @@ a{color:inherit}
   -webkit-box-decoration-break:clone;box-decoration-break:clone;
 }
 .al-body{margin-top:12px;max-width:40ch;font-size:17px;font-weight:500;color:var(--al-muted)}
-.al-actions{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px 14px}
-.al-btn--quiet{background:#fff}
+.al-actions{margin-top:26px;display:flex;flex-wrap:wrap;gap:14px 16px}
 
 .al-btn{
   display:inline-flex;align-items:center;justify-content:center;
@@ -250,6 +249,7 @@ a{color:inherit}
 .al-btn:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--al-ink)}
 .al-btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--al-ink)}
 .al-btn[aria-disabled="true"]{cursor:progress}
+.al-btn.al-btn--quiet{background:#fff}
 
 /* the lock, in miniature */
 .al-demo{margin:0}
