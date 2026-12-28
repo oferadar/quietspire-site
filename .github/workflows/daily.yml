@@ -1,0 +1,47 @@
+# Keeps the Hapax pages moving with nobody touching them: today's word at its
+# own address, the two feeds, the sitemap, and a note to the search engines
+# that accept one. See tools/daily.mjs. Free on a public repository.
+name: Hapax, every day
+on:
+  schedule:
+    # 12:07 am in New York in winter, 1:07 am in summer. Off the hour because
+    # GitHub runs late when everybody asks at once.
+    - cron: "7 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: hapax-daily
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tools/daily.mjs
+      - name: Commit what changed
+        id: commit
+        run: |
+          git add hapax/word-of-the-day/index.html hapax/feed.xml hapax/pins.xml sitemap.xml
+          if git diff --cached --quiet; then echo "changed=no" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Hapax: the word for $(TZ=America/New_York date +%F)"
+          git pull -q --rebase
+          git push -q
+          echo "changed=yes" >> "$GITHUB_OUTPUT"
+      # A push made with the built-in token does not rebuild the site by
+      # itself, so the build is asked for.
+      - name: Publish
+        if: steps.commit.outputs.changed == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" --jq .status
+      - name: Tell the search engines (Bing, Yandex, Seznam, Naver)
+        if: steps.commit.outputs.changed == 'yes'
+        run: |
+          sleep 90
+          day=$(TZ=America/New_York date +%F)
+          curl -sS -o /dev/null -w "IndexNow answered %{http_code}\n" --max-time 30 \
+            -H "Content-Type: application/json; charset=utf-8" https://api.indexnow.org/indexnow \
+            -d "{\"host\":\"quietspire.com\",\"key\":\"49400a268af51e3c3220d0fb1f52598f\",\"keyLocation\":\"https://quietspire.com/49400a268af51e3c3220d0fb1f52598f.txt\",\"urlList\":[\"https://quietspire.com/hapax/word-of-the-day/\",\"https://quietspire.com/hapax/word-of-the-day/$day.html\"]}"

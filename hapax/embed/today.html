@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Word of the day</title>
+<style>
+/* The app's own page, small: ink on paper, set like a dictionary entry.
+   Every pair is the app's (theme.ts) and clears 4.5 to 1. */
+:root{--bg:#fcfcfc;--ink:#171717;--quiet:#575757;--rule:#e6e6e6}
+[data-theme=dark]{--bg:#0c0c0c;--ink:#f2f2f2;--quiet:#a6a6a6;--rule:#262626}
+[data-theme=peony]{--bg:#f6c6ce;--ink:#4a1420;--quiet:#7c2c3e;--rule:#e9a6b2}
+[data-theme=sage]{--bg:#c9ddbc;--ink:#1b2a12;--quiet:#3e5a31;--rule:#a3c48e}
+[data-theme=mist]{--bg:#c3d9ed;--ink:#101e2c;--quiet:#34506a;--rule:#97bbda}
+[data-theme=lavender]{--bg:#d9cdef;--ink:#1f1638;--quiet:#4e3f76;--rule:#b4a1dd}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font:17px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main{min-height:100%;display:flex;flex-direction:column;padding:20px 22px 14px}
+p,h1{margin:0}
+.date{font-size:14px;color:var(--quiet)}
+h1{margin-top:8px;font-size:clamp(26px,11vw,42px);line-height:1.1;font-weight:700;letter-spacing:-.02em;overflow-wrap:anywhere}
+.say{margin-top:4px;font-size:15px;color:var(--quiet)}
+.means{margin-top:12px;font-size:18px}
+.used{margin-top:8px;font-size:15px;font-style:italic;color:var(--quiet)}
+footer{margin-top:auto;padding-top:12px}
+a{color:inherit}
+footer a{display:inline-flex;align-items:center;min-height:32px;font-size:14px;color:var(--quiet);text-decoration:none;border-bottom:1px solid var(--rule)}
+footer a:hover{color:var(--ink)}
+@media (max-width:340px){main{padding:14px 16px 8px}.means{margin-top:9px;font-size:16px}.used{margin-top:6px;font-size:14px}}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:2px}
+</style>
+</head>
+<body>
+<main>
+  <p class="date" id="date">Word of the day</p>
+  <h1 id="word">&nbsp;</h1>
+  <p class="say" id="say"></p>
+  <p class="means" id="means"><noscript>Today's word is on <a href="https://quietspire.com/hapax/word-of-the-day/" target="_top">the Hapax page</a>.</noscript></p>
+  <p class="used" id="used"></p>
+  <footer><a id="more" href="https://quietspire.com/hapax/word-of-the-day/" target="_top">¶ Hapax, one word a day</a></footer>
+</main>
+<script>
+(function () {
+  var theme = new URLSearchParams(location.search).get("theme");
+  if (theme) document.documentElement.dataset.theme = theme;
+  var $ = function (id) { return document.getElementById(id); };
+  var get = function (f) { return fetch("../data/" + f).then(function (r) { if (!r.ok) throw r.status; return r.json(); }); };
+  var shown = "";
+  function show() {
+    // The reader's own date, so the word changes at their midnight. The list
+    // is prepared two years ahead and nothing about the reader is sent.
+    var d = new Date();
+    var k = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+    if (k === shown) return;
+    Promise.all([get("days.json"), get("words.json")]).then(function (r) {
+      var w = r[1][r[0][k]];
+      if (!w) throw "no word";
+      shown = k;
+      $("date").textContent = "Word of the day, " + d.toLocaleDateString("en-US", { month: "long", day: "numeric" });
+      $("word").textContent = w[0];
+      $("say").textContent = w[1] + ", " + w[2];
+      $("means").textContent = w[3];
+      $("used").textContent = "\u201C" + w[4] + "\u201D";
+      $("more").href = "https://quietspire.com/hapax/word-of-the-day/" + k + ".html";
+    }).catch(function () {
+      if (shown) return;
+      $("word").textContent = "Today\u2019s word";
+      $("means").textContent = "It is one tap away, on the Hapax page.";
+    });
+  }
+  show();
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) show(); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6799694673">
+<title>Free word of the day for your website, blog or class page</title>
+<meta name="description" content="Put a new word on your website every day, with its meaning, pronunciation and an example. Free, no sign-up, no ads. Works on Google Sites, WordPress, Notion and any page that takes an embed.">
+<link rel="canonical" href="https://quietspire.com/hapax/embed/">
+<meta property="og:title" content="Free word of the day for your website, blog or class page">
+<meta property="og:description" content="Put a new word on your website every day, with its meaning, pronunciation and an example. Free, no sign-up, no ads. Works on Google Sites, WordPress, Notion and any page that takes an embed.">
+<meta property="og:type" content="article">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <div class="navrow">
+      <a class="brand" href="/index.html" style="text-decoration:none">Quietspire</a>
+      <nav><a href="/hapax/index.html">Hapax</a><a href="/hapax/words/index.html">Words</a><a href="/hapax/lists/index.html">Lists</a></nav>
+    </div>
+  </header>
+  <main class="hero" style="padding:48px 0 24px;text-align:left">
+    <h1 style="font-size:clamp(40px,9vw,68px)">A word of the day for your website</h1>
+    <p class="tag">Paste it once and it changes by itself every midnight. Free, with no sign-up, no ads and nothing collected from your visitors.</p>
+    <iframe id="box" src="/hapax/embed/today.html" title="Word of the day, as your visitors see it" width="100%" height="300" style="border:0;border-radius:12px;max-width:420px;display:block"></iframe>
+    <fieldset style="border:0;padding:0;margin:18px 0 0">
+      <legend style="padding:0;color:var(--ink)">Color</legend>
+      <div style="display:flex;flex-wrap:wrap;gap:4px 18px">
+        <label style="display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--ink)"><input type="radio" name="theme" value="" checked> Paper</label>
+        <label style="display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--ink)"><input type="radio" name="theme" value="dark"> Dark</label>
+        <label style="display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--ink)"><input type="radio" name="theme" value="peony"> Peony</label>
+        <label style="display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--ink)"><input type="radio" name="theme" value="sage"> Sage</label>
+        <label style="display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--ink)"><input type="radio" name="theme" value="mist"> Mist</label>
+        <label style="display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--ink)"><input type="radio" name="theme" value="lavender"> Lavender</label>
+      </div>
+    </fieldset>
+    <label for="code" style="display:block;margin:14px 0 6px;color:var(--ink)">Copy this onto your page</label>
+    <textarea id="code" readonly rows="6" style="width:100%;padding:14px;border-radius:12px;border:1px solid var(--faint);background:var(--bg2);color:var(--ink);font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;resize:vertical">&lt;iframe src=&quot;https://quietspire.com/hapax/embed/today.html&quot; title=&quot;Word of the day&quot; width=&quot;100%&quot; height=&quot;300&quot; style=&quot;border:1px solid #ccc;border-radius:12px;max-width:420px&quot; loading=&quot;lazy&quot;&gt;&lt;/iframe&gt;
+&lt;p&gt;Word of the day from &lt;a href=&quot;https://quietspire.com/hapax/&quot;&gt;Hapax&lt;/a&gt;&lt;/p&gt;</textarea>
+    <p style="margin-top:10px"><button id="copy" type="button" style="min-height:44px;padding:0 20px;border-radius:999px;border:0;background:var(--ink);color:#0e1622;font:600 16px/1 inherit;font-family:inherit;cursor:pointer">Copy the code</button> <span id="said" role="status" style="margin-left:10px;color:var(--ink)"></span></p>
+    <h2>Google Sites and class pages</h2>
+    <p>Open your site, choose Insert, then Embed, then Embed code. Paste, press Next, then Insert. Drag the corner until the whole word shows.</p>
+    <h2>WordPress</h2>
+    <p>Add a Custom HTML block where you want the word, and paste.</p>
+    <h2>Notion</h2>
+    <p>Type /embed and give it this address: https://quietspire.com/hapax/embed/today.html</p>
+    <h2>Feed readers</h2>
+    <p>The same word as a feed: <a href="/hapax/feed.xml">quietspire.com/hapax/feed.xml</a></p>
+    <h2>The words</h2>
+    <p>Every entry is written and checked by a person. They are the words the Hapax app shows on its Intermediate level, the same one for everybody each day. You can see <a href="/hapax/word-of-the-day/">today's word</a> or <a href="/hapax/words/">all 600</a>.</p>
+    <div class="card">
+      <p style="margin:0 0 12px">On your own phone, Hapax puts the word on your Lock Screen and Home Screen. No ads, no account.</p>
+      <div class="stores">
+        <a class="pill go" href="https://apps.apple.com/app/id6799694673">Download on the App Store</a>
+        <a class="pill go" href="https://play.google.com/store/apps/details?id=com.oferadar.hapax">Get it on Google Play</a>
+      </div>
+    </div>
+    <script>
+    (function () {
+      var code = document.getElementById("code"), box = document.getElementById("box"), said = document.getElementById("said");
+      var first = code.value, src = "/hapax/embed/today.html";
+      document.querySelectorAll("input[name=theme]").forEach(function (r) {
+        r.addEventListener("change", function () {
+          var q = r.value ? "?theme=" + r.value : "";
+          box.src = src + q;
+          code.value = first.replace(src, src + q);
+          said.textContent = "";
+        });
+      });
+      document.getElementById("copy").addEventListener("click", function () {
+        var ok = function () { said.textContent = "Copied"; };
+        var byHand = function () { code.focus(); code.select(); said.textContent = "Selected. Press copy on your keyboard."; };
+        if (navigator.clipboard) navigator.clipboard.writeText(code.value).then(ok, byHand); else byHand();
+      });
+    })();
+    </script>
+  </main>
+  <footer>
+    <span>© Quietspire LLC</span>
+    <span><a href="/hapax/embed/">Free word of the day for your site</a>  <a href="/hapax/privacy.html">Privacy</a>  <a href="/hapax/support.html">Support</a></span>
+  </footer>
+</div>
+</body>
+</html>
