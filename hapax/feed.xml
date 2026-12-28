@@ -5,17 +5,8 @@
 <link>https://quietspire.com/hapax/</link>
 <description>One word a day, with its meaning and an example, written and checked by hand.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 28 Dec 2026 10:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 10:00:00 GMT</lastBuildDate>
 <atom:link href="https://quietspire.com/hapax/feed.xml" rel="self" type="application/rss+xml"/>
-<item>
-<title>exacerbate (ig-ZAS-er-bayt)</title>
-<link>https://quietspire.com/hapax/word-of-the-day/2026-12-28.html</link>
-<guid isPermaLink="true">https://quietspire.com/hapax/word-of-the-day/2026-12-28.html</guid>
-<pubDate>Mon, 28 Dec 2026 10:00:00 GMT</pubDate>
-<description>verb. To make a problem worse. “Honking exacerbates precisely nothing.”</description>
-<enclosure url="https://quietspire.com/hapax/pins/exacerbate.png" length="55054" type="image/png"/>
-<media:content url="https://quietspire.com/hapax/pins/exacerbate.png" medium="image" type="image/png" width="1000" height="1500"/>
-</item>
 <item>
 <title>fickle (FIK-uhl)</title>
 <link>https://quietspire.com/hapax/word-of-the-day/2026-12-27.html</link>
@@ -132,6 +123,15 @@
 <description>adjective. Refusing to change one’s position; unshakable. “She was adamant that the launch wait for the fix.”</description>
 <enclosure url="https://quietspire.com/hapax/pins/adamant.png" length="56001" type="image/png"/>
 <media:content url="https://quietspire.com/hapax/pins/adamant.png" medium="image" type="image/png" width="1000" height="1500"/>
+</item>
+<item>
+<title>conflate (kuhn-FLAYT)</title>
+<link>https://quietspire.com/hapax/word-of-the-day/2026-12-14.html</link>
+<guid isPermaLink="true">https://quietspire.com/hapax/word-of-the-day/2026-12-14.html</guid>
+<pubDate>Mon, 14 Dec 2026 10:00:00 GMT</pubDate>
+<description>verb. To mistakenly merge two distinct things into one. “The report conflates users who left with users who never signed up.”</description>
+<enclosure url="https://quietspire.com/hapax/pins/conflate.png" length="64541" type="image/png"/>
+<media:content url="https://quietspire.com/hapax/pins/conflate.png" medium="image" type="image/png" width="1000" height="1500"/>
 </item>
 </channel>
 </rss>
