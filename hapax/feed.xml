@@ -5,8 +5,17 @@
 <link>https://quietspire.com/hapax/</link>
 <description>One word a day, with its meaning and an example, written and checked by hand.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 28 Dec 2026 10:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 10:00:00 GMT</lastBuildDate>
 <atom:link href="https://quietspire.com/hapax/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>wistful (WIST-fuhl)</title>
+<link>https://quietspire.com/hapax/word-of-the-day/2026-12-29.html</link>
+<guid isPermaLink="true">https://quietspire.com/hapax/word-of-the-day/2026-12-29.html</guid>
+<pubDate>Tue, 29 Dec 2026 10:00:00 GMT</pubDate>
+<description>adjective. Full of gentle, thoughtful longing. “He went wistful at the smell of his grandmother’s spice cabinet.”</description>
+<enclosure url="https://quietspire.com/hapax/pins/wistful.png" length="52441" type="image/png"/>
+<media:content url="https://quietspire.com/hapax/pins/wistful.png" medium="image" type="image/png" width="1000" height="1500"/>
+</item>
 <item>
 <title>exacerbate (ig-ZAS-er-bayt)</title>
 <link>https://quietspire.com/hapax/word-of-the-day/2026-12-28.html</link>
@@ -123,15 +132,6 @@
 <description>adjective. Holding firmly to a goal or position; persistent and not easily discouraged. “She was tenacious in negotiations, returning to the same point until it was won.”</description>
 <enclosure url="https://quietspire.com/hapax/pins/tenacious.png" length="69982" type="image/png"/>
 <media:content url="https://quietspire.com/hapax/pins/tenacious.png" medium="image" type="image/png" width="1000" height="1500"/>
-</item>
-<item>
-<title>adamant (AD-uh-muhnt)</title>
-<link>https://quietspire.com/hapax/word-of-the-day/2026-12-15.html</link>
-<guid isPermaLink="true">https://quietspire.com/hapax/word-of-the-day/2026-12-15.html</guid>
-<pubDate>Tue, 15 Dec 2026 10:00:00 GMT</pubDate>
-<description>adjective. Refusing to change one’s position; unshakable. “She was adamant that the launch wait for the fix.”</description>
-<enclosure url="https://quietspire.com/hapax/pins/adamant.png" length="56001" type="image/png"/>
-<media:content url="https://quietspire.com/hapax/pins/adamant.png" medium="image" type="image/png" width="1000" height="1500"/>
 </item>
 </channel>
 </rss>
