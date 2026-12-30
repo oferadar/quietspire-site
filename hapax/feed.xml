@@ -5,8 +5,17 @@
 <link>https://quietspire.com/hapax/</link>
 <description>One word a day, with its meaning and an example, written and checked by hand.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 29 Dec 2026 10:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 10:00:00 GMT</lastBuildDate>
 <atom:link href="https://quietspire.com/hapax/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>articulate (ahr-TIK-yuh-lit)</title>
+<link>https://quietspire.com/hapax/word-of-the-day/2026-12-30.html</link>
+<guid isPermaLink="true">https://quietspire.com/hapax/word-of-the-day/2026-12-30.html</guid>
+<pubDate>Wed, 30 Dec 2026 10:00:00 GMT</pubDate>
+<description>adjective. Expressing ideas clearly and fluently. “The most articulate answer came from the quietest student.”</description>
+<enclosure url="https://quietspire.com/hapax/pins/articulate.png" length="56364" type="image/png"/>
+<media:content url="https://quietspire.com/hapax/pins/articulate.png" medium="image" type="image/png" width="1000" height="1500"/>
+</item>
 <item>
 <title>wistful (WIST-fuhl)</title>
 <link>https://quietspire.com/hapax/word-of-the-day/2026-12-29.html</link>
@@ -123,15 +132,6 @@
 <description>verb. To long deeply for something. “City kids yearned for a yard, any yard at all.”</description>
 <enclosure url="https://quietspire.com/hapax/pins/yearn.png" length="46013" type="image/png"/>
 <media:content url="https://quietspire.com/hapax/pins/yearn.png" medium="image" type="image/png" width="1000" height="1500"/>
-</item>
-<item>
-<title>tenacious (tuh-NAY-shuhs)</title>
-<link>https://quietspire.com/hapax/word-of-the-day/2026-12-16.html</link>
-<guid isPermaLink="true">https://quietspire.com/hapax/word-of-the-day/2026-12-16.html</guid>
-<pubDate>Wed, 16 Dec 2026 10:00:00 GMT</pubDate>
-<description>adjective. Holding firmly to a goal or position; persistent and not easily discouraged. “She was tenacious in negotiations, returning to the same point until it was won.”</description>
-<enclosure url="https://quietspire.com/hapax/pins/tenacious.png" length="69982" type="image/png"/>
-<media:content url="https://quietspire.com/hapax/pins/tenacious.png" medium="image" type="image/png" width="1000" height="1500"/>
 </item>
 </channel>
 </rss>
