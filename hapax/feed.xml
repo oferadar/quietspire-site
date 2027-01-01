@@ -5,8 +5,17 @@
 <link>https://quietspire.com/hapax/</link>
 <description>One word a day, with its meaning and an example, written and checked by hand.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 31 Dec 2026 10:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 10:00:00 GMT</lastBuildDate>
 <atom:link href="https://quietspire.com/hapax/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>fathom (FATH-uhm)</title>
+<link>https://quietspire.com/hapax/word-of-the-day/2027-01-01.html</link>
+<guid isPermaLink="true">https://quietspire.com/hapax/word-of-the-day/2027-01-01.html</guid>
+<pubDate>Fri, 01 Jan 2027 10:00:00 GMT</pubDate>
+<description>verb. To understand something deeply; to get to the bottom of. “She couldn’t fathom why the printer worked only on Thursdays.”</description>
+<enclosure url="https://quietspire.com/hapax/pins/fathom.png" length="61541" type="image/png"/>
+<media:content url="https://quietspire.com/hapax/pins/fathom.png" medium="image" type="image/png" width="1000" height="1500"/>
+</item>
 <item>
 <title>disdain (dis-DAYN)</title>
 <link>https://quietspire.com/hapax/word-of-the-day/2026-12-31.html</link>
@@ -123,15 +132,6 @@
 <description>adjective. Dark, serious, or gloomy in tone. “The locker room was somber until someone found the bloopers reel.”</description>
 <enclosure url="https://quietspire.com/hapax/pins/somber.png" length="60923" type="image/png"/>
 <media:content url="https://quietspire.com/hapax/pins/somber.png" medium="image" type="image/png" width="1000" height="1500"/>
-</item>
-<item>
-<title>hinder (HIN-der)</title>
-<link>https://quietspire.com/hapax/word-of-the-day/2026-12-18.html</link>
-<guid isPermaLink="true">https://quietspire.com/hapax/word-of-the-day/2026-12-18.html</guid>
-<pubDate>Fri, 18 Dec 2026 10:00:00 GMT</pubDate>
-<description>verb. To make progress difficult. “Loose gravel hindered the climbers more than the slope itself.”</description>
-<enclosure url="https://quietspire.com/hapax/pins/hinder.png" length="50441" type="image/png"/>
-<media:content url="https://quietspire.com/hapax/pins/hinder.png" medium="image" type="image/png" width="1000" height="1500"/>
 </item>
 </channel>
 </rss>
